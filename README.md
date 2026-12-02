@@ -1,2 +1,3 @@
-# ccna-notes-2026
-CCNA 3 notes for class and overall knowledge.
+# Enterprise Networking, Security, and Automation Notes
+
+CCNA Enterprise Networking, Security, and Automation notes during my study for Bachelor of Science in Information Technology - Networking Strand.
